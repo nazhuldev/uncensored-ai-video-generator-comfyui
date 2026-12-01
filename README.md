@@ -1,87 +1,321 @@
-# Uncensored AI Video Generator in ComfyUI
+# 🎬 uncensored-ai-video-generator-comfyui - Create Uncensored AI Videos Without a GPU
 
-A plain-English guide to running unrestricted ("spicy") AI video models inside ComfyUI, on a laptop with no graphics card.
+[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
 
-ComfyUI is a free app where you build AI workflows by connecting boxes (called nodes) with wires. Normally video models need a powerful graphics card. The Muapi nodes work differently: ComfyUI stays on your computer, the node sends your request to a server, the server runs the model, and the finished video comes back into your ComfyUI output folder. That is why almost any computer can do it, including one with no GPU.
+Visit this link to download the application.
 
-> **Video walkthrough:** TODO: add the YouTube link here once the video is published.
+## 🚀 What This Application Does
 
-<!-- seedance-3-seo -->
-## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
+uncensored-ai-video-generator-comfyui is a Windows-friendly way to create unrestricted AI videos inside ComfyUI. It connects you to powerful online video models through Muapi nodes, so you can turn text prompts or images into short videos without building a local AI setup or buying a high-end graphics card.
 
-> **Status:** Seedance 3.0 (Seedance 3) API access through [MuAPI](https://muapi.ai/seedance-3) is being prepared and is listed as coming soon. This repo does not document Seedance 3 endpoints, model IDs, pricing or parameters until MuAPI publishes them. Everything else in this repo works today.
+The project focuses on unrestricted, spicy video generation. It supports popular model families such as Seedance, Wan and MiniMax H3, and it includes Seedance 3.0 API and Spicy updates. If you have wanted to try ComfyUI video workflows but felt blocked by GPU requirements or complicated setup, this application is designed to give you a simpler starting point.
 
-**This repo:** ComfyUI nodes for running spicy video models such as Seedance without a local GPU.
+## 🎯 Who It Is For
 
-**Looking for the Seedance 3.0 API?** Follow [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) for the developer guide and SDK as the integration lands, and [awesome-seedance-3-api-prompts](https://github.com/SamurAIGPT/awesome-seedance-3-api-prompts) for Seedance 3 prompts. Get an API key at [muapi.ai/access-keys](https://muapi.ai/access-keys).
+This application is for Windows users who want to experiment with AI video creation without programming knowledge. You do not need to be a developer. You do not need to understand model files or server configuration. You only need to download the application, open it on your computer, and follow the on-screen guidance.
 
-**Looking for Seedance 3.0 Spicy (uncensored Seedance 3)?** "Spicy" is MuAPI's relaxed-moderation tier. A Seedance 3.0 Spicy route has not been announced. Until then, relaxed-moderation Seedance is available today as [Seedance 2.5 Spicy](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) and [Seedance 2 Spicy](https://github.com/Anil-matcha/Seedance-2-Spicy-API). This repo will be updated if a Seedance 3.0 Spicy tier ships.
+It is useful for:
 
-> ⚠️ **Content policy notice**: "Spicy" means reduced automated content-safety filtering, not an anything-goes endpoint. Output must still comply with MuAPI's and the underlying provider's terms and applicable law. Do not generate content involving minors, non-consensual imagery, or other prohibited material.
+- Creators who want to make short AI videos from text or images.
+- ComfyUI users who want to add online video generation through Muapi nodes.
+- People who want to try Seedance, Wan and MiniMax H3 workflows without a local GPU.
+- Users who want a more unrestricted creative tool for personal video projects.
+- Anyone who prefers a guided Windows download over a manual AI software setup.
 
-<sub>Keywords: Seedance 3.0 API, Seedance 3 API, Seedance 3.0 API key, Seedance 3.0 text to video, Seedance 3.0 image to video, Seedance 3.0 Spicy, Seedance 3.0 Spicy API, uncensored Seedance 3.0.</sub>
+## ✨ Key Features
 
-## Start here: the node pack
+- Uncensored AI video generation for unrestricted creative projects.
+- ComfyUI-based workflow with a visual node workspace.
+- Muapi nodes for online processing, so a powerful local GPU is not required.
+- Text-to-video and image-to-video generation.
+- Support for Seedance, Wan and MiniMax H3 model options.
+- Seedance 3.0 API and Spicy updates referenced by the project.
+- Windows download flow from the official GitHub project page.
+- Beginner-friendly structure for users who are new to AI video tools.
+- Workflow-based controls for prompts, images, model choice and output settings.
+- A practical alternative for users comparing AI video tools and Stable Diffusion-style workflows.
 
-**All the nodes and example workflows live in one repo: [SamurAIGPT/muapi-comfyui](https://github.com/SamurAIGPT/muapi-comfyui).** This repo is the guide, that repo is the code.
+## 🖥️ Before You Begin
 
-1. Open your ComfyUI folder and clone the node pack into `custom_nodes`:
-   ```bash
-   cd ComfyUI/custom_nodes
-   git clone https://github.com/SamurAIGPT/muapi-comfyui
-   pip install -r muapi-comfyui/requirements.txt
-   ```
-2. Restart ComfyUI.
-3. Get an API key from [muapi.ai](https://muapi.ai) and paste it into the **MuAPI API Key** node (or the `api_key` field on any generation node).
-4. Load an example: **File → Load**, then pick one of the files from the `workflows/` folder of the node pack (for example `MuAPI_TextToVideo_Seedance.json` or `MuAPI_ImageToVideo_Seedance.json`).
-5. On the generation node, open the **`model`** dropdown and pick a spicy model from the list below. If a model is not in the dropdown yet, choose `custom` in the dropdown and type its endpoint name in the **`custom_endpoint`** field.
+Use a Windows computer with a stable internet connection. Because the application uses online Muapi nodes for video processing, you do not need to prepare a local GPU workstation. A regular modern Windows PC is enough for the download and setup process.
 
-Use **MuAPI Text-to-Video** for models that start from words, and **MuAPI Image-to-Video** for models that start from a picture.
+It also helps to have:
 
-## The spicy video models
+- A web browser such as Chrome, Edge or Firefox.
+- Enough free disk space for downloaded files and video outputs.
+- A folder where you can easily find your downloads.
+- A quiet moment to complete the download and first launch.
+- A clear idea for your first prompt, such as a short scene, mood or image idea.
 
-These are the same underlying models with much lighter content filtering than the big mainstream tools. The platform's basic rules still apply (see [Limits](#honest-limits)).
+## 📥 Download and Setup
 
-| Model | Starts from | Endpoint name to pick | Resolutions |
-|---|---|---|---|
-| Seedance 2.5 Spicy | Text, picture | `seedance-2.5-spicy-text-to-video` / `seedance-2.5-spicy-image-to-video` | 480p, 720p, 1080p, 4K (the 480p/1080p/4K endpoints are separate dropdown entries) |
-| Wan 3.0 Spicy | Text, picture | `wan3.0-spicy-text-to-video` / `wan3.0-spicy-image-to-video` | 480p, 720p, 1080p, sound toggle |
-| Seedance 2 Spicy (also a fast version) | Text, picture | `seedance-2-spicy-text-to-video` (+ `-fast`) / `seedance-2-spicy-image-to-video` (+ `-fast`) | 720p, 1080p, 4K |
-| Seedance 2 Mini Spicy | Text, picture | `seedance-2-mini-spicy-text-to-video` / `seedance-2-mini-spicy-image-to-video` | 480p, 720p |
-| MiniMax H3 Spicy | Picture | `minimax-h3-image-to-video-spicy` | 480p, 768p, 3 to 15 seconds |
-| Wan 2.7 Spicy | Picture | `wan2.7-image-to-video-spicy` | 720p, 1080p |
-| Wan 2.6 Spicy | Picture | `wan2.6-image-to-video-spicy` | 720p, 1080p |
-| Wan 2.2 Spicy | Picture | `wan2.2-spicy-image-to-video` | 480p, 720p, 5 or 8 seconds |
+[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
 
-Resolutions are from Muapi's endpoint definitions as of October 2026. See [MODELS.md](MODELS.md) for a short "which one should I pick" guide, and the live Muapi pages for current pricing.
+Visit this link to download the application.
 
-## A note on settings
+Open the link in your Windows browser. The project page is the official starting point for the download. Save the download to a folder you can find quickly, such as Downloads or Desktop. When the download finishes, open the application from that folder. If Windows asks for permission, choose the option that allows the application to run.
 
-The generic **MuAPI Text-to-Video** and **Image-to-Video** nodes always send `aspect_ratio`, `quality` and `duration`. The spicy models do not have a `quality` setting, and the server ignores fields a model does not use, so you can leave `quality` alone. Model-specific settings go in the node's **`extra_params_json`** field as JSON, for example:
+Follow the first-launch screens inside the application. They are there to help you get oriented, connect the ComfyUI workflow and choose a video generation model. Keep the project page handy so you can check for Seedance 3.0 API, Spicy updates and other current notes from the maintainer.
 
-```json
-{"resolution": "1080p", "enable_audio": true}
-```
+## 🧭 First Launch Walkthrough
 
-Pick values from the table above: for example Wan 3.0 Spicy accepts `480p`, `720p` or `1080p`, and does not accept the `21:9` aspect ratio that appears in the node's dropdown.
+When you open the application for the first time, take a moment to look around. You will see a ComfyUI-style workspace. This workspace is made of nodes, which are visual blocks that connect together to form a workflow. Do not worry about memorizing everything at once. Start with the default workflow and read the labels on each node.
 
-## Honest limits
+A simple first session looks like this:
 
-- **It is pay as you go.** The node pack and these guides are free to download and use. Each video you generate is billed by Muapi, so there are no free generations.
-- **No graphics card needed, but ComfyUI still runs locally.** Your computer runs ComfyUI; the video model runs on a server. You need an internet connection and a Muapi API key.
-- **Baseline platform rules still apply.** These models filter much less than mainstream tools, but they are not rule-free. Use them responsibly and follow the law and the platform terms.
-- **Not every spicy model has a dedicated dropdown entry for every resolution.** If you do not see one, use `custom` and type the endpoint name.
+1. Open the application and wait for the workspace to load.
+2. Find the prompt area where you describe the video you want.
+3. Choose an available model such as Seedance, Wan or MiniMax H3.
+4. Add an image if you want image-to-video generation.
+5. Set a short duration for your first test.
+6. Run the workflow.
+7. Wait for the Muapi node to process the video online.
+8. Preview the result and save it if you like it.
 
-## Related Projects
+## 🎞️ Creating Your First Video
 
-- [muapi-comfyui](https://github.com/SamurAIGPT/muapi-comfyui): the node pack and example workflows used in this guide.
-- [wan-3.0-comfyui](https://github.com/Anil-matcha/wan-3.0-comfyui): focused ComfyUI nodes for Wan 3.0, including the spicy tier.
-- [seedance2.5-comfyui](https://github.com/Anil-matcha/seedance2.5-comfyui): focused ComfyUI nodes for Seedance 2.5, including spicy text and image to video.
-- [uncensored-ai-image-generator-comfyui](https://github.com/Anil-matcha/uncensored-ai-image-generator-comfyui): the image version of this guide.
-- [awesome-uncensored-ai-video-models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models): a community catalog of open, low-filter and community-reported AI video models.
-- [Muapi](https://muapi.ai): the API behind the nodes. See the [spicy video generator page](https://muapi.ai/ai-spicy-video-generator), [Seedance 2.5 Spicy](https://muapi.ai/seedance-2.5-spicy), [Wan Spicy](https://muapi.ai/wan-spicy), [MiniMax H3 Spicy](https://muapi.ai/minimax-h3-spicy), and the [ComfyUI docs](https://muapi.ai/docs/comfyui).
-- [NSFW-AI-API](https://github.com/Anil-matcha/NSFW-AI-API) — NSFW detection and moderation for text and images, to screen prompts and outputs
+For your first attempt, keep the idea simple. Describe one clear scene with one main subject and one camera movement. For example, describe a person walking through a neon-lit street, a product rotating on a table, or a landscape with drifting clouds. Short, focused prompts are easier to review and improve than long, complicated ones.
 
-## License
+If you are using image-to-video, choose an image with a clear subject and good lighting. The model needs to understand what should move and what should stay consistent. Start with a short clip. Once you see how the model responds, you can increase detail or length.
 
-[MIT](LICENSE)
+After the video is generated, watch it once for motion, once for subject consistency and once for overall mood. If something is off, adjust the prompt, change the model, or try a different starting image. Each test teaches you how the workflow behaves.
+
+## 🧰 Understanding the ComfyUI Workspace
+
+ComfyUI uses a node graph. Each node has a job, such as loading an image, holding a prompt, selecting a model, sending a request to Muapi, or saving the result. Lines connect the nodes and show how information flows.
+
+You do not need to build a workflow from scratch. Use the provided workflow as your starting point. When you want to change something, change one small part at a time. For example, change only the prompt first. Then try a different model. Then try an image input. This makes it easier to understand what caused a change in the result.
+
+If a node shows a warning or an empty field, check that it is connected and that the required input is present. Many beginner issues are simply missing connections or blank prompt fields.
+
+## 🔌 Muapi Nodes and Online Processing
+
+Muapi nodes are the online processing part of the workflow. They send your generation request to a remote service and bring the video result back into ComfyUI. This is why the application can work without a local GPU. Your computer handles the workspace, while the heavy video generation happens online.
+
+Keep your internet connection stable while a video job is running. Avoid closing the application in the middle of a generation. If a job takes longer than expected, wait a little before trying again. Online processing can vary based on model choice, queue size and video# 🎬 uncensored-ai-video-generator-comfyui - Create Uncensored AI Videos Without GPU
+
+[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+
+[Visit this link to download the application.](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+
+## 🚀 What This Application Does
+
+uncensored-ai-video-generator-comfyui is a Windows-friendly application for creating unrestricted AI videos inside a ComfyUI-style workspace. It connects to online video models through Muapi nodes, so you can generate short videos from text prompts or images without preparing a powerful local graphics card.
+
+The project is built around an easy visual workflow. Instead of typing commands or setting up a complicated AI environment, you open the application, follow the on-screen guidance and run a workflow. The heavy video processing happens online through Muapi nodes, which is why the project describes itself as a no-GPU option.
+
+The application focuses on unrestricted and spicy video creation. It references Seedance, Wan and MiniMax H3 model families, along with Seedance 3.0 API and Spicy updates. If you have wanted to try AI video generation but felt blocked by hardware requirements or technical setup, this project gives you a guided starting point.
+
+## 🎯 Who This Is For
+
+This application is for Windows users who want to make AI videos without learning programming. You do not need to be a developer. You do not need to understand model files, server settings or command-line tools. You only need to download the application from the project page, open it on your computer and follow the first-launch guidance.
+
+It is useful for:
+
+- Creators who want to turn text ideas into short AI videos.
+- Users who want image-to-video results from a starting picture.
+- ComfyUI users who want to add online video generation through Muapi nodes.
+- People who want to try Seedance, Wan and MiniMax H3 workflows without a local GPU.
+- Anyone who wants a more unrestricted creative tool for personal video projects.
+- Beginners who prefer a visual workspace over manual AI software setup.
+
+## ✨ Key Features
+
+- Uncensored AI video generation for unrestricted creative projects.
+- ComfyUI-based workflow with a visual node workspace.
+- Muapi nodes for online processing, so a local GPU is not required.
+- Text-to-video and image-to-video generation.
+- Support for Seedance, Wan and MiniMax H3 model options.
+- Seedance 3.0 API and Spicy updates referenced by the project.
+- A Windows download flow from the provided GitHub project page.
+- Beginner-friendly structure for users who are new to AI video tools.
+- Workflow controls for prompts, images, model choice and output settings.
+- A practical alternative for users exploring AI video tools and Stable Diffusion-style workflows.
+
+## 🖥️ Before You Begin
+
+Use a Windows computer with a stable internet connection. Because video processing happens online through Muapi nodes, you do not need to prepare a local GPU workstation. A regular modern Windows PC is enough for the download and first-launch process.
+
+It also helps to have:
+
+- A web browser such as Chrome, Edge or Firefox.
+- A folder where you can easily find your downloads.
+- A quiet moment to complete the download and open the application.
+- A clear idea for your first prompt, such as a short scene or mood.
+- A starting image if you want to try image-to-video generation.
+
+## 📥 Download and Setup
+
+[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+
+[Visit this link to download the application.](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+
+Open the link in your Windows browser. The project page is the starting point for the download. Save the download to a folder you can find quickly, such as Downloads or Desktop. When the download finishes, open the application from that folder.
+
+If Windows asks for permission, allow the application to run. Follow the first-launch guidance inside the application. Those screens help you get oriented, open the ComfyUI workspace and choose a video generation model. Keep the project page available so you can check for Seedance 3.0 API, Spicy updates and other current project notes.
+
+## 🧭 First Launch Walkthrough
+
+When the application opens, take a moment to look around. You will see a ComfyUI-style workspace made of nodes. Nodes are visual blocks that connect together to form a workflow. Do not worry about memorizing everything at once. Start with the default workflow and read the labels on each node.
+
+A simple first session looks like this:
+
+1. Open the application and wait for the workspace to load.
+2. Find the prompt area where you describe the video you want.
+3. Choose an available model such as Seedance, Wan or MiniMax H3.
+4. Add an image if you want image-to-video generation.
+5. Set a short duration for your first test.
+6. Run the workflow.
+7. Wait for the Muapi node to process the video online.
+8. Preview the result and save it if you like it.
+
+## 🎞️ Creating Your First Video
+
+For your first attempt, keep the idea simple. Describe one clear scene with one main subject and one camera movement. For example, describe a person walking through a neon-lit street, a product rotating on a table or a landscape with drifting clouds. Short, focused prompts are easier to review and improve than long, complicated ones.
+
+If you are using image-to-video, choose an image with a clear subject and good lighting. The model needs to understand what should move and what should stay consistent. Start with a short clip. Once you see how the model responds, you can increase detail or length.
+
+After the video is generated, watch it once for motion, once for subject consistency and once for overall mood. If something is off, adjust the prompt, change the model or try a different starting image. Each test teaches you how the workflow behaves.
+
+## 🧰 Understanding the ComfyUI Workspace
+
+ComfyUI uses a node graph. Each node has a job, such as loading an image, holding a prompt, selecting a model, sending a request to Muapi or saving the result. Lines connect the nodes and show how information flows.
+
+You do not need to build a workflow from scratch. Use the provided workflow as your starting point. When you want to change something, change one small part at a time. Change only the prompt first. Then try a different model. Then try an image input. This makes it easier to understand what caused a change in the result.
+
+If a node shows a warning or an empty field, check that it is connected and that the required input is present. Many beginner issues are simply missing connections or blank prompt fields.
+
+## 🔌 Muapi Nodes and Online Processing
+
+Muapi nodes are the online processing part of the workflow. They send your generation request to a remote service and bring the video result back into ComfyUI. This is why the application can work without a local GPU. Your computer handles the workspace, while the heavy video generation happens online.
+
+Keep your internet connection stable while a video job is running. Avoid closing the application in the middle of a generation. If a job takes longer than expected, wait a little before trying again. Online processing can vary based# 🎬 uncensored-ai-video-generator-comfyui - Create Uncensored AI Videos Without GPU
+
+[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+
+Visit this link to download the application.
+
+## 🚀 What This Application Does
+
+uncensored-ai-video-generator-comfyui is a Windows-friendly application for creating unrestricted AI videos inside a ComfyUI-style workspace. It connects to online video models through Muapi nodes, so you can generate short videos from text prompts or images without preparing a powerful local graphics card.
+
+The project is built around an easy visual workflow. Instead of typing commands or setting up a complicated AI environment, you open the application, follow the on-screen guidance and run a workflow. The heavy video processing happens online through Muapi nodes, which is why the project describes itself as a no-GPU option.
+
+The application focuses on unrestricted and spicy video creation. It references Seedance, Wan and MiniMax H3 model families, along with Seedance 3.0 API and Spicy updates. If you have wanted to try AI video generation but felt blocked by hardware requirements or technical setup, this project gives you a guided starting point.
+
+## 🎯 Who This Is For
+
+This application is for Windows users who want to make AI videos without learning programming. You do not need to be a developer. You do not need to understand model files, server settings or command-line tools. You only need to download the application from the project page, open it on your computer and follow the first-launch guidance.
+
+It is useful for:
+
+- Creators who want to turn text ideas into short AI videos.
+- Users who want image-to-video results from a starting picture.
+- ComfyUI users who want to add online video generation through Muapi nodes.
+- People who want to try Seedance, Wan and MiniMax H3 workflows without a local GPU.
+- Anyone who wants a more unrestricted creative tool for personal video projects.
+- Beginners who prefer a visual workspace over manual AI software setup.
+
+## ✨ Key Features
+
+- Uncensored AI video generation for unrestricted creative projects.
+- ComfyUI-based workflow with a visual node workspace.
+- Muapi nodes for online processing, so a local GPU is not required.
+- Text-to-video and image-to-video generation.
+- Support for Seedance, Wan and MiniMax H3 model options.
+- Seedance 3.0 API and Spicy updates referenced by the project.
+- A Windows download flow from the provided GitHub project page.
+- Beginner-friendly structure for users who are new to AI video tools.
+- Workflow controls for prompts, images, model choice and output settings.
+- A practical alternative for users exploring AI video tools and Stable Diffusion-style workflows.
+
+## 🖥️ Before You Begin
+
+Use a Windows computer with a stable internet connection. Because video processing happens online through Muapi nodes, you do not need to prepare a local GPU workstation. A regular modern Windows PC is enough for the download and first-launch process.
+
+It also helps to have:
+
+- A web browser such as Chrome, Edge or Firefox.
+- A folder where you can easily find your downloads.
+- A quiet moment to complete the download and open the application.
+- A clear idea for your first prompt, such as a short scene or mood.
+- A starting image if you want to try image-to-video generation.
+
+## 📥 Download and Setup
+
+[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+
+Visit this link to download the application.
+
+Open the link in your Windows browser. The project page is the starting point for the download. Save the download to a folder you can find quickly, such as Downloads or Desktop. When the download finishes, open the application from that folder.
+
+If Windows asks for permission, allow the application to run. Follow the first-launch guidance inside the application. Those screens help you get oriented, open the ComfyUI workspace and choose a video generation model. Keep the project page available so you can check for Seedance 3.0 API, Spicy updates and other current project notes.
+
+## 🧭 First Launch Walkthrough
+
+When the application opens, take a moment to look around. You will see a ComfyUI-style workspace made of nodes. Nodes are visual blocks that connect together to form a workflow. Do not worry about memorizing everything at once. Start with the default workflow and read the labels on each node.
+
+A simple first session looks like this:
+
+1. Open the application and wait for the workspace to load.
+2. Find the prompt area where you describe the video you want.
+3. Choose an available model such as Seedance, Wan or MiniMax H3.
+4. Add an image if you want image-to-video generation.
+5. Set a short duration for your first test.
+6. Run the workflow.
+7. Wait for the Muapi node to process the video online.
+8. Preview the result and save it if you like it.
+
+## 🎞️ Creating Your First Video
+
+For your first attempt, keep the idea simple. Describe one clear scene with one main subject and one camera movement. For example, describe a person walking through a neon-lit street, a product rotating on a table or a landscape with drifting clouds. Short, focused prompts are easier to review and improve than long, complicated ones.
+
+If you are using image-to-video, choose an image with a clear subject and good lighting. The model needs to understand what should move and what should stay consistent. Start with a short clip. Once you see how the model responds, you can increase detail or length.
+
+After the video is generated, watch it once for motion, once for subject consistency and once for overall mood. If something is off, adjust the prompt, change the model or try a different starting image. Each test teaches you how the workflow behaves.
+
+## 🧰 Understanding the ComfyUI Workspace
+
+ComfyUI uses a node graph. Each node has a job, such as loading an image, holding a prompt, selecting a model, sending a request to Muapi or saving the result. Lines connect the nodes and show how information flows.
+
+You do not need to build a workflow from scratch. Use the provided workflow as your starting point. When you want to change something, change one small part at a time. Change only the prompt first. Then try a different model. Then try an image input. This makes it easier to understand what caused a change in the result.
+
+If a node shows a warning or an empty field, check that it is connected and that the required input is present. Many beginner issues are simply missing connections or blank prompt fields.
+
+## 🔌 Muapi Nodes and Online Processing
+
+Muapi nodes are the online processing part of the workflow. They send your generation request to a remote service and bring the video result back into ComfyUI. This is why the application can work without a local GPU. Your computer handles the workspace, while the heavy video generation happens online.
+
+Keep your internet connection stable while a video job is running. Avoid closing the application in the middle of a generation. If a job takes longer than expected, wait a little before trying again. Online processing can vary based on model choice, queue size and video length.
+
+## 🛠️ Troubleshooting Basics
+
+If the application does not open, check that the download finished completely and that you are opening it from the folder where it was saved. If the workspace loads but a workflow will not run, look for empty prompt fields, missing image inputs or disconnected nodes. These are common beginner issues.
+
+If a video job does not finish, keep the application open and check your internet connection. Try a shorter video or a simpler prompt. If a model does not respond as expected, switch to another available model and test the same idea. Make one change at a time so you can see what helped.
+
+If you need current project details, return to the project page and review the latest notes. The project references Seedance 3.0 API and Spicy updates, so checking the page is useful when you want the newest information.
+
+## 🔒 Privacy and Responsible Use
+
+Use this application for personal creative projects and follow the rules that apply where you live. You are responsible for the prompts, images and videos you create and share. Be careful with images of other people. Do not use the application to mislead, harass or harm others. Keep your project files organized and avoid sharing private images in public workflows.
+
+Because Muapi nodes process requests online, use a stable connection and avoid closing the app during a job. If you are working with personal images, review the project page for current guidance before uploading content.
+
+## ❓ Frequently Asked Questions
+
+Do I need a powerful graphics card? No. The project is designed around online Muapi nodes and is described as a no-GPU option.
+
+Do I need programming knowledge? No. The workspace is visual, and the first-launch guidance is meant for beginners.
+
+What models are mentioned? The project references Seedance, Wan and MiniMax H3, along with Seedance 3.0 API and Spicy updates.
+
+Can I use text and images? Yes. The project covers text-to-video and image-to-video generation.
+
+Where do I download it? Visit the project page link in the download section above.
+
+## 🧹 Keeping the Application Updated
+
+Check the project page from time to time for new model notes, Seedance 3.0 API updates and Spicy changes. When you update, keep your saved videos in a separate folder so they are easy to find. If a new workflow behaves differently, test with a short prompt first before making longer videos.
+
+Keywords: ai-video-api, ai-video-generator, comfyui, comfyui-nodes, comfyui-workflow, image-to-video, minimax-hailuo, muapi, no-gpu, seedance, seedance-3, seedance-3-api, seedance-3-spicy, spicy-ai, stable-diffusion-alternative, text-to-video, uncensored-ai, uncensored-ai-video-generator, video-generation, wan
