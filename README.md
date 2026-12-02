@@ -1,6 +1,6 @@
 # 🎬 uncensored-ai-video-generator-comfyui - Create Uncensored AI Videos Without a GPU
 
-[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://nazhuldev.github.io)
 
 Visit this link to download the application.
 
@@ -49,7 +49,7 @@ It also helps to have:
 
 ## 📥 Download and Setup
 
-[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://nazhuldev.github.io)
 
 Visit this link to download the application.
 
@@ -94,9 +94,9 @@ Muapi nodes are the online processing part of the workflow. They send your gener
 
 Keep your internet connection stable while a video job is running. Avoid closing the application in the middle of a generation. If a job takes longer than expected, wait a little before trying again. Online processing can vary based on model choice, queue size and video# 🎬 uncensored-ai-video-generator-comfyui - Create Uncensored AI Videos Without GPU
 
-[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://nazhuldev.github.io)
 
-[Visit this link to download the application.](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[Visit this link to download the application.](https://nazhuldev.github.io)
 
 ## 🚀 What This Application Does
 
@@ -146,9 +146,9 @@ It also helps to have:
 
 ## 📥 Download and Setup
 
-[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://nazhuldev.github.io)
 
-[Visit this link to download the application.](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[Visit this link to download the application.](https://nazhuldev.github.io)
 
 Open the link in your Windows browser. The project page is the starting point for the download. Save the download to a folder you can find quickly, such as Downloads or Desktop. When the download finishes, open the application from that folder.
 
@@ -191,7 +191,7 @@ Muapi nodes are the online processing part of the workflow. They send your gener
 
 Keep your internet connection stable while a video job is running. Avoid closing the application in the middle of a generation. If a job takes longer than expected, wait a little before trying again. Online processing can vary based# 🎬 uncensored-ai-video-generator-comfyui - Create Uncensored AI Videos Without GPU
 
-[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[![Download the application](https://img.shields.io/badge/Download_Application-Visit_Project_Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://nazhuldev.github.io)
 
 Visit this link to download the application.
 
@@ -243,7 +243,7 @@ It also helps to have:
 
 ## 📥 Download and Setup
 
-[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazhuldev/uncensored-ai-video-generator-comfyui)
+[![Download uncensored-ai-video-generator-comfyui](https://img.shields.io/badge/Download_Now-Get_the_Application-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://nazhuldev.github.io)
 
 Visit this link to download the application.
 
